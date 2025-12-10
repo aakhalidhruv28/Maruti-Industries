@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maruti Industries | Premium Digital Card</title>
+    <meta name="description"
+        content="Maruti Industries - Manufacturer of Elevator Parts, Sheet Metal Parts, and Zinc Plating Specialist.">
+
+    <!-- Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap"
+        rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Elements -->
+    <div class="bg-decoration"></div>
+
+    <!-- Main Card Container -->
+    <div class="card-container">
+
+        <!-- Header -->
+        <header class="header">
+            <div class="logo-area">
+                <img src="logo.png" alt="Maruti Industries Logo" class="logo-img">
+            </div>
+            <h1>MARUTI INDUSTRIES</h1>
+            <div class="tagline">Premium Manufacturing Solutions</div>
+            <div class="sub-tagline">Elevator Parts • Sheet Metal • Zinc Plating</div>
+        </header>
+
+        <!-- Main Actions -->
+        <div class="actions">
+            <a href="https://wa.me/917016932482" class="btn btn-primary" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp
+            </a>
+            <button id="save-contact-btn" class="btn btn-secondary">
+                <i class="fa-solid fa-user-plus"></i> Save Contact
+            </button>
+        </div>
+
+        <!-- GSTIN Row -->
+        <div class="gstin-row">
+            <div class="gstin-label">GSTIN Registered</div>
+            <div class="gstin-number">24DIZPP1908L1ZJ</div>
+        </div>
+
+        <!-- Services -->
+        <div class="section-title">
+            <h3>Our Expertise</h3>
+            <div class="line"></div>
+        </div>
+
+        <div class="services-scroll">
+            <div class="service-card">
+                <div class="s-icon"><i class="fa-solid fa-cogs"></i></div>
+                <h4>Elevator Parts</h4>
+                <p>Precision Components</p>
+            </div>
+            <div class="service-card">
+                <div class="s-icon"><i class="fa-solid fa-layer-group"></i></div>
+                <h4>Sheet Metal</h4>
+                <p>Custom Fabrication</p>
+            </div>
+            <div class="service-card">
+                <div class="s-icon"><i class="fa-solid fa-flask"></i></div>
+                <h4>Zinc Plating</h4>
+                <p>Corrosion Protection</p>
+            </div>
+            <div class="service-card">
+                <div class="s-icon"><i class="fa-solid fa-industry"></i></div>
+                <h4>Manufacturing</h4>
+                <p>End-to-End Solutions</p>
+            </div>
+        </div>
+
+        <!-- Gallery Preview -->
+        <div class="section-title">
+            <h3>Product Gallery</h3>
+            <div class="line"></div>
+        </div>
+        <div class="gallery-preview" id="gallery-preview">
+            <!-- Images injected by JS -->
+        </div>
+        <button id="view-gallery-btn" class="btn btn-text">View All Products <i
+                class="fa-solid fa-arrow-right"></i></button>
+
+        <!-- Contact Info -->
+        <div class="section-title">
+            <h3>Contact Us</h3>
+            <div class="line"></div>
+        </div>
+
+        <div class="contact-list">
+            <a href="tel:+917016932482" class="c-item">
+                <div class="c-icon"><i class="fa-solid fa-phone"></i></div>
+                <div class="c-info">
+                    <strong>+91 70169 32482</strong>
+                    <div>Phone Number</div>
+                </div>
+            </a>
+
+            <a href="mailto:marutiind1980@gmail.com" class="c-item">
+                <div class="c-icon"><i class="fa-solid fa-envelope"></i></div>
+                <div class="c-info">
+                    <strong>marutiind1980@gmail.com</strong>
+                    <div>Email Us</div>
+                </div>
+            </a>
+
+            <a href="https://maps.app.goo.gl/BqhwqMjraeDqDsQN7" target="_blank" class="c-item">
+                <div class="c-icon"><i class="fa-solid fa-location-dot"></i></div>
+                <div class="c-info">
+                    <strong>B-49 Nakshatra Ind. Hub</strong>
+                    <div>Bakrol Gatrad Road, Ahmedabad</div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="dev-credit">
+                &copy; 2025 Maruti Industries<br>
+                Developed by <a href="https://techydhruv.com" target="_blank">Techy Dhruv</a>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- Gallery Modal (Grid View) -->
+    <div id="gallery-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Product Gallery</h2>
+                <span class="close-modal"><i class="fa-solid fa-xmark"></i></span>
+            </div>
+            <div class="modal-gallery-grid" id="modal-gallery-grid"></div>
+        </div>
+    </div>
+
+    <!-- Lightbox Overlay (Single Image View) -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-lightbox"><i class="fa-solid fa-xmark"></i></span>
+        <div class="lightbox-nav prev"><i class="fa-solid fa-chevron-left"></i></div>
+        <div class="lightbox-nav next"><i class="fa-solid fa-chevron-right"></i></div>
+        <div class="lightbox-container">
+            <img id="lightbox-img" src="" alt="Gallery Image">
+        </div>
+        <div class="lightbox-counter"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
